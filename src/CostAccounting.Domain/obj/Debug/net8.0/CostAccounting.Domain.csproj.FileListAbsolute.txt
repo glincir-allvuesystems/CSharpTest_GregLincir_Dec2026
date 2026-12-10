@@ -1,0 +1,12 @@
+C:\Users\glincir\Projects\CostAccounting\src\CostAccounting.Domain\bin\Debug\net8.0\CostAccounting.Domain.deps.json
+C:\Users\glincir\Projects\CostAccounting\src\CostAccounting.Domain\bin\Debug\net8.0\CostAccounting.Domain.dll
+C:\Users\glincir\Projects\CostAccounting\src\CostAccounting.Domain\bin\Debug\net8.0\CostAccounting.Domain.pdb
+C:\Users\glincir\Projects\CostAccounting\src\CostAccounting.Domain\obj\Debug\net8.0\CostAccounting.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\glincir\Projects\CostAccounting\src\CostAccounting.Domain\obj\Debug\net8.0\CostAccounting.Domain.AssemblyInfoInputs.cache
+C:\Users\glincir\Projects\CostAccounting\src\CostAccounting.Domain\obj\Debug\net8.0\CostAccounting.Domain.AssemblyInfo.cs
+C:\Users\glincir\Projects\CostAccounting\src\CostAccounting.Domain\obj\Debug\net8.0\CostAccounting.Domain.csproj.CoreCompileInputs.cache
+C:\Users\glincir\Projects\CostAccounting\src\CostAccounting.Domain\obj\Debug\net8.0\CostAccounting.Domain.dll
+C:\Users\glincir\Projects\CostAccounting\src\CostAccounting.Domain\obj\Debug\net8.0\refint\CostAccounting.Domain.dll
+C:\Users\glincir\Projects\CostAccounting\src\CostAccounting.Domain\obj\Debug\net8.0\CostAccounting.Domain.pdb
+C:\Users\glincir\Projects\CostAccounting\src\CostAccounting.Domain\obj\Debug\net8.0\ref\CostAccounting.Domain.dll
+C:\Users\glincir\Projects\CostAccounting\src\CostAccounting.Domain\obj\Debug\net8.0\CostAcco.4DD2F103.Up2Date

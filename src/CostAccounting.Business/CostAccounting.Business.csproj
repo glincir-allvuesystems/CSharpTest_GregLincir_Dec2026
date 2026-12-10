@@ -1,0 +1,9 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <!-- Business depends on Domain and on the Data *abstraction* (ILotRepository). -->
+  <ItemGroup>
+    <ProjectReference Include="..\CostAccounting.Domain\CostAccounting.Domain.csproj" />
+    <ProjectReference Include="..\CostAccounting.Data\CostAccounting.Data.csproj" />
+  </ItemGroup>
+
+</Project>

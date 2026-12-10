@@ -1,0 +1,13 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\src\\CostAccounting.Business",
+    "\\src\\CostAccounting.Data",
+    "\\src\\CostAccounting.Domain",
+    "\\src\\CostAccounting.Presentation",
+    "\\tests",
+    "\\tests\\CostAccounting.Tests"
+  ],
+  "SelectedNode": "\\CostAccounting.slnx",
+  "PreviewInSolutionExplorer": false
+}

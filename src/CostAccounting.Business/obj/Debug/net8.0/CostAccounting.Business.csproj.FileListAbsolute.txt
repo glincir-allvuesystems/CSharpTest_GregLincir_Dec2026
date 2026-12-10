@@ -1,0 +1,17 @@
+C:\Users\glincir\Projects\CostAccounting\src\CostAccounting.Business\bin\Debug\net8.0\CostAccounting.Business.deps.json
+C:\Users\glincir\Projects\CostAccounting\src\CostAccounting.Business\bin\Debug\net8.0\CostAccounting.Business.dll
+C:\Users\glincir\Projects\CostAccounting\src\CostAccounting.Business\bin\Debug\net8.0\CostAccounting.Business.pdb
+C:\Users\glincir\Projects\CostAccounting\src\CostAccounting.Business\bin\Debug\net8.0\CostAccounting.Data.dll
+C:\Users\glincir\Projects\CostAccounting\src\CostAccounting.Business\bin\Debug\net8.0\CostAccounting.Domain.dll
+C:\Users\glincir\Projects\CostAccounting\src\CostAccounting.Business\bin\Debug\net8.0\CostAccounting.Domain.pdb
+C:\Users\glincir\Projects\CostAccounting\src\CostAccounting.Business\bin\Debug\net8.0\CostAccounting.Data.pdb
+C:\Users\glincir\Projects\CostAccounting\src\CostAccounting.Business\obj\Debug\net8.0\CostAccounting.Business.csproj.AssemblyReference.cache
+C:\Users\glincir\Projects\CostAccounting\src\CostAccounting.Business\obj\Debug\net8.0\CostAccounting.Business.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\glincir\Projects\CostAccounting\src\CostAccounting.Business\obj\Debug\net8.0\CostAccounting.Business.AssemblyInfoInputs.cache
+C:\Users\glincir\Projects\CostAccounting\src\CostAccounting.Business\obj\Debug\net8.0\CostAccounting.Business.AssemblyInfo.cs
+C:\Users\glincir\Projects\CostAccounting\src\CostAccounting.Business\obj\Debug\net8.0\CostAccounting.Business.csproj.CoreCompileInputs.cache
+C:\Users\glincir\Projects\CostAccounting\src\CostAccounting.Business\obj\Debug\net8.0\CostAcco.86A95964.Up2Date
+C:\Users\glincir\Projects\CostAccounting\src\CostAccounting.Business\obj\Debug\net8.0\CostAccounting.Business.dll
+C:\Users\glincir\Projects\CostAccounting\src\CostAccounting.Business\obj\Debug\net8.0\refint\CostAccounting.Business.dll
+C:\Users\glincir\Projects\CostAccounting\src\CostAccounting.Business\obj\Debug\net8.0\CostAccounting.Business.pdb
+C:\Users\glincir\Projects\CostAccounting\src\CostAccounting.Business\obj\Debug\net8.0\ref\CostAccounting.Business.dll

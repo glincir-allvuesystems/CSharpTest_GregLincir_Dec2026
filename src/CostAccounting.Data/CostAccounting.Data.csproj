@@ -1,0 +1,7 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <ItemGroup>
+    <ProjectReference Include="..\CostAccounting.Domain\CostAccounting.Domain.csproj" />
+  </ItemGroup>
+
+</Project>

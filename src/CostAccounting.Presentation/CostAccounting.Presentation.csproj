@@ -1,0 +1,14 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+  </PropertyGroup>
+
+  <!-- Data is referenced only by the composition root (Program.cs). -->
+  <ItemGroup>
+    <ProjectReference Include="..\CostAccounting.Domain\CostAccounting.Domain.csproj" />
+    <ProjectReference Include="..\CostAccounting.Business\CostAccounting.Business.csproj" />
+    <ProjectReference Include="..\CostAccounting.Data\CostAccounting.Data.csproj" />
+  </ItemGroup>
+
+</Project>

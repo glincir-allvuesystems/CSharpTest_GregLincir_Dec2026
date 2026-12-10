@@ -1,0 +1,56 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "CostAccounting.Business/1.0.0": {
+        "dependencies": {
+          "CostAccounting.Data": "1.0.0",
+          "CostAccounting.Domain": "1.0.0"
+        },
+        "runtime": {
+          "CostAccounting.Business.dll": {}
+        }
+      },
+      "CostAccounting.Data/1.0.0": {
+        "dependencies": {
+          "CostAccounting.Domain": "1.0.0"
+        },
+        "runtime": {
+          "CostAccounting.Data.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "CostAccounting.Domain/1.0.0": {
+        "runtime": {
+          "CostAccounting.Domain.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "CostAccounting.Business/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "CostAccounting.Data/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "CostAccounting.Domain/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

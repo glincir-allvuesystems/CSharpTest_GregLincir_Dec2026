@@ -1,0 +1,15 @@
+C:\Users\glincir\Projects\CostAccounting\src\CostAccounting.Data\bin\Debug\net8.0\CostAccounting.Data.deps.json
+C:\Users\glincir\Projects\CostAccounting\src\CostAccounting.Data\bin\Debug\net8.0\CostAccounting.Data.dll
+C:\Users\glincir\Projects\CostAccounting\src\CostAccounting.Data\bin\Debug\net8.0\CostAccounting.Data.pdb
+C:\Users\glincir\Projects\CostAccounting\src\CostAccounting.Data\bin\Debug\net8.0\CostAccounting.Domain.dll
+C:\Users\glincir\Projects\CostAccounting\src\CostAccounting.Data\bin\Debug\net8.0\CostAccounting.Domain.pdb
+C:\Users\glincir\Projects\CostAccounting\src\CostAccounting.Data\obj\Debug\net8.0\CostAccounting.Data.csproj.AssemblyReference.cache
+C:\Users\glincir\Projects\CostAccounting\src\CostAccounting.Data\obj\Debug\net8.0\CostAccounting.Data.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\glincir\Projects\CostAccounting\src\CostAccounting.Data\obj\Debug\net8.0\CostAccounting.Data.AssemblyInfoInputs.cache
+C:\Users\glincir\Projects\CostAccounting\src\CostAccounting.Data\obj\Debug\net8.0\CostAccounting.Data.AssemblyInfo.cs
+C:\Users\glincir\Projects\CostAccounting\src\CostAccounting.Data\obj\Debug\net8.0\CostAccounting.Data.csproj.CoreCompileInputs.cache
+C:\Users\glincir\Projects\CostAccounting\src\CostAccounting.Data\obj\Debug\net8.0\CostAcco.F44EF9FF.Up2Date
+C:\Users\glincir\Projects\CostAccounting\src\CostAccounting.Data\obj\Debug\net8.0\CostAccounting.Data.dll
+C:\Users\glincir\Projects\CostAccounting\src\CostAccounting.Data\obj\Debug\net8.0\refint\CostAccounting.Data.dll
+C:\Users\glincir\Projects\CostAccounting\src\CostAccounting.Data\obj\Debug\net8.0\CostAccounting.Data.pdb
+C:\Users\glincir\Projects\CostAccounting\src\CostAccounting.Data\obj\Debug\net8.0\ref\CostAccounting.Data.dll
